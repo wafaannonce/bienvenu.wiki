@@ -1,0 +1,3 @@
+[wafaannonce](https://www.wafaannonce.ma/deposer-une-annonce.htm)est le site des annonces gratuites au Maroc. Créé en 2017, le site reçoit aujourd'hui plus d'utilisateurs uniques par mois et quelques  nouvelles annonces par jour.
+
+Nous sommes plus de collaborateurs à travailler aujourd'hui sur Wafaannoncema pour permettre aux marocains de vendre et acheter leur biens et services en toute sécurité et efficacité : Véhicules, immobilier, multimédia et informatique, habillement, mobilier de maison, services...
